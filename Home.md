@@ -50,7 +50,7 @@
 ### Most Relevant Sentences Extraction
 
  * This is achieved appling typical [automatic summarization](https://en.wikipedia.org/wiki/Automatic_summarization)
-   techniques like extractive summarization or [keyphrase extraction](https://en.wikipedia.org/wiki/Automatic_summarization#Keyphrase_extraction).
+   techniques like extractive summarization or [key phrase extraction](https://en.wikipedia.org/wiki/Automatic_summarization#Keyphrase_extraction).
    
  * The sentence relevance is calculated taking into account two main criteria:
  
