@@ -55,7 +55,7 @@
  * The sentence relevance is calculated taking into account two main criteria:
  
    * Similarity of the sentence with the title: using the algorithm provided from
-     [this paper]('https://doi.org/10.1016/j.csl.2016.01.003).
+     [this paper](https://doi.org/10.1016/j.csl.2016.01.003).
           
    * Multiple combinations of the TF/IDF of each term of the sentence, using the keyword
      extraction mechanism described above.
