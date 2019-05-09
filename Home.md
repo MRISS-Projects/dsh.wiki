@@ -1,14 +1,14 @@
-# Document Smart Hightlights
+# Document Smart Highlights
 
- Document Smart Hightlights aims to provide a set of web services to allow uploading
+ Document Smart Highlights aims to provide a set of web services to allow uploading
  of PDF and HTML files and return a list of keywords and most relevant sentences.
- Thi system applies state of the art algorithms, using NLP techniques to produce
+ This system applies state of the art algorithms, using NLP techniques to produce
  both the list of keywords and most relevant sentences. This last one, using
  automatic document summarization techniques.
  
 ## Overall Process Description
 
- The overal process of file submission and keywords/relevant sentece extraction is
+ The overall process of file submission and keywords/relevant sentence extraction is
  described as follows:
  
 ### File Submission
@@ -17,13 +17,13 @@
  
  * User uses a web service call to submit/upload a file.
  
-   * System sumit the file to process assynchronously and return a token to the user
+   * System submit the file to process asynchronously and return a token to the user
  
  * User uses a web service call to keep probing the status of file processing, using
-   the token previsously returned.
+   the token previously returned.
    
- * When the file processin is done, the previous call return success and user uses
-   another call to retreive the results having two parts:
+ * When the file processing is done, the previous call return success and user uses
+   another call to retrieve the results having two parts:
    
    * A list of keywords
    
@@ -33,7 +33,7 @@
 
  * The first processing task is to submit files to a database where it will 
    be indexed and processed to be able to identify individual terms or tokens
-   inside the file context. This is used submiting the files to be stored at
+   inside the file context. This is used submitting the files to be stored at
    a database provided by [Apache SOLR](http://lucene.apache.org/solr/).
    
 ### File Keyword Extraction
@@ -49,7 +49,7 @@
 
 ### Most Relevant Sentences Extraction
 
- * This is achieved appling typical [automatic summarization](https://en.wikipedia.org/wiki/Automatic_summarization)
+ * This is achieved applying typical [automatic summarization](https://en.wikipedia.org/wiki/Automatic_summarization)
    techniques like extractive summarization or [key phrase extraction](https://en.wikipedia.org/wiki/Automatic_summarization#Keyphrase_extraction).
    
  * The sentence relevance is calculated taking into account two main criteria:
