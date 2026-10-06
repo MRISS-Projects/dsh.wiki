@@ -1,3 +1,6 @@
 # Document Processing Workflow
 
-![](https://github.com/MRISS-Projects/dsh/blob/DEVELOP/src/site/resources/images/workflow.jpg)
+The statuses a document moves through, and the transitions between them, are drawn in
+[`specs/architecture/document-status-workflow.md`](https://github.com/MRISS-Projects/dsh/blob/DEVELOP/specs/architecture/document-status-workflow.md).
+That diagram is generated from `DocumentStatus` in `dsh-data`, and the build fails when it no
+longer matches the code.
